@@ -37,23 +37,6 @@ This repository documents my learning and experimentation as I progress from fou
 - **Deep Learning:** TensorFlow, Keras, PyTorch
 - **Version Control:** Git and GitHub
 
-## 📂 Repository Structure
-
-```text
-ML-to-GenAI/
-│
-├── 01-Python-for-AI/
-├── 02-Data-Analysis/
-├── 03-Data-Preprocessing/
-├── 04-Machine-Learning/
-├── 05-Neural-Networks/
-├── 06-Deep-Learning/
-├── 07-NLP/
-├── 08-Generative-AI/
-├── 09-Final-Project/
-│
-└── README.md
-```
 
 ## 💡 Approach
 
